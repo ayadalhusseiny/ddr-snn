@@ -1,0 +1,22 @@
+# Benchmark Suites and Theory Verification
+
+Each script in `experiments/03_phase1_temporal_shd/` evaluates five paired seeds (`SEEDS = [42, 7, 13, 99, 2024]`) and records population standard deviations (`ddof=0`) in bundled JSON logs. Pass `--plot-only` to any benchmark except `9.9` and `9.14` to redraw its charts from cached results. Start with `project_9_8` for main benchmarks. Run `project_9_9` for proofs.
+
+## Core Benchmarks
+
+- `project_9_1_ddrv4_deep_reliability/main.py`: Held-out Temporal XOR at $L=4,5$ (`T=20`, `dec>=14`, `alpha=0.92`, `640/640`, 40 epochs), comparing unstabilized DFA, error-only DDR, norm-controlled DFA, and early stabilization.
+- `project_9_2_sequential_mnist/main.py`: Sequential $L=3$ Temporal MNIST (`T=16`, `dec>=11`, `alpha=0.90`, `3200/2000`, frozen test `seed=2026`, 8 epochs). By default it expects files under `get_data_root() / "mnist"`; pass `--download` to fetch them.
+- `project_9_3_shd_audio_benchmark/main.py`: Synthetic 20-class SCFD (`T=25`, `dec>=18`, `alpha=0.90`, `1600/400`, 12 epochs) contrasting matched `DFA Fair`, BPTT, and base DDR.
+- `project_9_5_ddrv4_ablation/main.py`: Ablates `rho_max` norm clipping and smooth NMDA gating $\psi$ on $L=4$ XOR (`T=20`, `alpha=0.92`) and 20-class SCFD (`T=25`, `alpha=0.90`).
+- `project_9_6_real_shd_benchmark/main.py`: Official ZenkeLab 20-class Real SHD (`T=30`, `dec>=20`, `alpha=0.90`, `count_mode="log1p"`, `8156/2264`, 15 epochs, `torch.set_num_threads(4)`). Place `shd_train.h5` and `shd_test.h5` in `get_data_root() / "shd"`.
+- `project_9_7_feedback_plasticity_sweep/main.py`: Error-only grid (`alpha_cov=0`, `torch.set_num_threads(4)`) across $\eta_{B,0}\in\{0.01, 0.05, 0.10\}\times\lambda_a\in\{0, 3\cdot 10^{-4}, 10^{-3}\}$ plus $(0.50, 0)$ stress on MNIST (`--download` supported), paired with a $2\times 2$ $\mathrm{Oja}\times\text{Anchor}$ factorial on Real SHD.
+- `project_9_8_covariant_ddr/main.py`: Primary 5-seed covariant DDR suite (`cov_weight > 0`, `cov_beta=0.80`) covering XOR ($L=4,5$), Temporal MNIST, SCFD, Official Real SHD, matched schedules, and `WT-DFA` with Holm--Bonferroni tests (`--controls-only`, `--download`, `--refresh-de-seeded`).
+
+## Theory Verification and Stress Controls
+
+- `project_9_9_theory_derivations/main.py`: Runs `91/91` automated analytical checks spanning `SymPy` symbolic identities, Gaussian quadrature, RK4 ODE envelopes, Bessel scaling, $4\times 10^6$-sample Monte Carlo trials, Oja `tr_norm` bounds, Corollary 1 $1/\sqrt{K}$ suppression, and live frozen-$W$ `PyTorch` runs across Sections 3--4 and Appendices B.1--B.7.
+- `project_9_10_rebuttal_stress_tests/main.py`: Causal centering and temporal-encoding suite (`Track F`: `tonic` and `uncentered` SCFD at `B=64`, literal `B=1` streaming, and SHD zero-batch; `Track G`: pure `binary` SHD with $t/t_{\max}$ and fixed `1.0s` inputs; `Track H`: Real SHD `DECOLLE`, Weight Mirroring, and 15/30-ep `BPTT`; `--track {all,f,g,h,h-traces}`).
+- `project_9_11_deep_hardware_scale/main.py`: Update cadence, depth scaling, and quantization benchmarks (`Track I`: `per_step` vs `batch_end`, neuron-local `per_row`, Theorem 2 diagnostics; `Track J`: 30-ep DDR vs BPTT; `Track K`: $L=4$ SCFD, wide $L=3$ SHD `256-128-64`, 12-ep MNIST; `Track L`: `PTQ8/PTQ6`, `QAT8`, SHD `B=1`; `--track {all,i,j,k,k3,l}`).
+- `project_9_12_hardware_vision/main.py`: Edge precision, Weight Mirroring, and event vision (`Track M1`: `STE8`, zero-$v_t$ `MomSign`, `MomSGD`, and literal `B=1` `Plain-SGD`/`MomSGD`; `Track M2`: recurrent spiking `WM-LIF` and Corollary 1 signed-drift checks; `Track M3`: Official `60k/10k` N-MNIST via `tonic`; `--track {all,m1,m2,m2b,m3,plot}`).
+- `project_9_13_audit_fixes/main.py`: Cadence flush, Oja normalization, and matched baseline comparisons (`Track N1`: zero-error `cov_step_flush` plus `tr_norm` and `gram_iso` Oja audits on wide SHD/XOR; `Track N2`: `B=1` `Plain-SGD` DFA, `MomSGD` DFA, unbiased `WM-LIF`, `lr=0.009` trace-`DECOLLE`; `Track N3`: `32^4` XOR Corollary 1; `Track N4`: `6k/2k` N-MNIST across `binary`/`log1p`, `WT-DFA`, `DECOLLE`, `BPTT`; `--track {all,n1,n1b_gram,n2,n3,n4,plot}`).
+- `project_9_14_rebuttal_controls/main.py`: Impulse-equivalent scheduling and causal vision controls (`Track O1`: once-per-batch `eq-EMA` equivalence at $\beta_{\mathrm{eq}}=0.85^{11}$ with $\lVert W_{\mathrm{ff}}\rVert_F$ and $\psi_{\min}$; `Track O2`: SCFD checkpoint trajectory under Corollary 1; `Track O3`: strictly causal fixed-window `315 ms` N-MNIST controls across `DFA`, `DDR`, and `WT-DFA`; `--track {all,o1,o2,o3}`).

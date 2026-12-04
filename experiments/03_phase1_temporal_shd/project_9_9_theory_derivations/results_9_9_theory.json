@@ -1,0 +1,1137 @@
+{
+  "total_checks": 91,
+  "passed": 91,
+  "failed": 0,
+  "elapsed_sec": 27.313613299978897,
+  "results": {
+    "section3": {
+      "psi_v4_at_d10": 0.002071005990728736
+    },
+    "prop1": {
+      "tanh_1": 0.7615941559557649,
+      "t_cross_symbolic": "1/(alpha_eff*eta_W*psi)"
+    },
+    "thm1": {
+      "mc_rows": [
+        {
+          "theta_deg": 20,
+          "mc_total": 0.03781164631873115,
+          "closed_total": 0.03780189833354623,
+          "mc_feedback": 0.03422737825001946,
+          "closed_feedback": 0.03421945386880559,
+          "mc_forward": 0.003584268068711688,
+          "kappa_bar": 0.8894383355520785,
+          "abs_err": 9.747985184917207e-06
+        },
+        {
+          "theta_deg": 60,
+          "mc_total": 0.1469813811325214,
+          "closed_total": 0.1470237977686526,
+          "mc_feedback": 0.12403100065373616,
+          "closed_feedback": 0.1240550477686526,
+          "mc_forward": 0.022950380478785233,
+          "kappa_bar": 0.9451813163325913,
+          "abs_err": 4.241663613119284e-05
+        },
+        {
+          "theta_deg": 90,
+          "mc_total": 0.030497313133180753,
+          "closed_total": 0.030625000000000017,
+          "mc_feedback": -0.0001243700541567906,
+          "closed_feedback": 2.0812040750468618e-17,
+          "mc_forward": 0.030621683187337545,
+          "kappa_bar": 0.9711040540695967,
+          "abs_err": 0.00012768686681926406
+        },
+        {
+          "theta_deg": 120,
+          "mc_total": -0.10103915709447589,
+          "closed_total": -0.10108629776865256,
+          "mc_feedback": -0.12399021689210649,
+          "closed_feedback": -0.12405504776865255,
+          "mc_forward": 0.022951059797630603,
+          "kappa_bar": 0.9451813163325913,
+          "abs_err": 4.714067417667389e-05
+        },
+        {
+          "theta_deg": 160,
+          "mc_total": -0.030657970599634113,
+          "closed_total": -0.030637009404064962,
+          "mc_feedback": -0.03422993734240724,
+          "closed_feedback": -0.034219453868805615,
+          "mc_forward": 0.003571966742773131,
+          "kappa_bar": 0.8894383355520785,
+          "abs_err": 2.0961195569151048e-05
+        }
+      ],
+      "max_abs_err": 0.00012768686681926406
+    },
+    "thm2": {
+      "g_min_demo": 0.047093805443971924,
+      "final_theta": 3.3493409862145734e-06
+    },
+    "thm3": {
+      "e_max_ce": 0.4949747468305833,
+      "eta_max_ema_ce": 0.8081220356417687,
+      "safety_margin_91": 5.387480237611792
+    },
+    "thm4": {
+      "max_mult_ratio": 0.12049908466391455,
+      "min_psi_ratio": 66.15250263830586,
+      "max_sub_ratio": 0.09063628262672918
+    },
+    "prop2": {
+      "traces_92": [
+        1.8432,
+        1.3824,
+        0.9216
+      ],
+      "traces_93": [
+        1.8432,
+        0.9216
+      ],
+      "oja_L_final": 1.0145412473578379e-08,
+      "eigs_tr_norm": {
+        "SCFD_128x20": {
+          "tr_G": 1.8432,
+          "legacy_min_mult": 0.8382359743118286,
+          "tr_norm_min_mult": 0.9122374057769775
+        },
+        "K2_SHD_256x20": {
+          "tr_G": 31.359999999999996,
+          "legacy_min_mult": -1.4147593975067139,
+          "tr_norm_min_mult": 0.9229987263679504
+        },
+        "XOR_20x2": {
+          "tr_G": 3.2000000000000006,
+          "legacy_min_mult": -0.8119430541992188,
+          "tr_norm_min_mult": 0.43376779556274414
+        }
+      }
+    },
+    "thm5": {
+      "cov_mc_rows": [
+        {
+          "theta_deg": 20,
+          "actual_drift_B256": 0.004404605815071023,
+          "expected_drift_B256": 0.004404487524953459,
+          "actual_drift_B16": 0.004147738662960902,
+          "expected_drift_B16": 0.004145400023485608
+        },
+        {
+          "theta_deg": 60,
+          "actual_drift_B256": 0.028172904726124437,
+          "expected_drift_B256": 0.028239257812499998,
+          "actual_drift_B16": 0.026522608157472177,
+          "expected_drift_B16": 0.026578124999999998
+        },
+        {
+          "theta_deg": 90,
+          "actual_drift_B256": 0.037693843269270215,
+          "expected_drift_B256": 0.037652343750000004,
+          "actual_drift_B16": 0.035496143936224606,
+          "expected_drift_B16": 0.035437500000000004
+        },
+        {
+          "theta_deg": 120,
+          "actual_drift_B256": 0.028258582969196155,
+          "expected_drift_B256": 0.02823925781250001,
+          "actual_drift_B16": 0.026598154310351303,
+          "expected_drift_B16": 0.026578125000000008
+        },
+        {
+          "theta_deg": 140,
+          "actual_drift_B256": 0.015544353025254974,
+          "expected_drift_B256": 0.015557041436461841,
+          "actual_drift_B16": 0.01463553874020657,
+          "expected_drift_B16": 0.014641921351964087
+        },
+        {
+          "theta_deg": 160,
+          "actual_drift_B256": 0.004412666054221199,
+          "expected_drift_B256": 0.004404487524953462,
+          "actual_drift_B16": 0.004147428491088547,
+          "expected_drift_B16": 0.0041454000234856115
+        }
+      ],
+      "max_cov_mc_err": 6.635308637556112e-05,
+      "live_pytorch": {
+        "err_only": [
+          -0.545958936214447,
+          -0.5048944354057312
+        ],
+        "cov_only": [
+          -0.545958936214447,
+          0.520569384098053
+        ],
+        "ddr_v4_cov": [
+          -0.545958936214447,
+          0.5130769610404968
+        ],
+        "l2_err_only": [
+          [
+            -0.6950763463973999,
+            -0.5606685876846313
+          ],
+          [
+            -0.4382094144821167,
+            -0.3837719261646271
+          ]
+        ],
+        "l2_ddr_v4_cov": [
+          [
+            -0.6950763463973999,
+            -0.5606685876846313
+          ],
+          [
+            0.32579681277275085,
+            0.6502760648727417
+          ]
+        ],
+        "l2_sparse_err_only": [
+          [
+            -0.6950763463973999,
+            -0.5606685876846313
+          ],
+          [
+            -0.4681732654571533,
+            -0.48472529649734497
+          ]
+        ],
+        "l2_sparse_ddr_v4_cov": [
+          [
+            -0.6950763463973999,
+            -0.5606685876846313
+          ],
+          [
+            -0.026141472160816193,
+            0.27241837978363037
+          ]
+        ]
+      }
+    },
+    "cor1": {
+      "cor_rows": [
+        {
+          "K": 2,
+          "rms_c": 1.996245250986018,
+          "rms_proj_u": 1.4078198247421134,
+          "ratio": 0.7052339005173538,
+          "expected_1_sqrt_K": 0.7071067811865475,
+          "mean_signed_over_rms": 2.2451633741200386e-05,
+          "frac_cs_bound_positive": 0.19934,
+          "frac_actual_signed_positive": 0.7483
+        },
+        {
+          "K": 10,
+          "rms_c": 1.9991022218535743,
+          "rms_proj_u": 0.6311660731667718,
+          "ratio": 0.31572476197918103,
+          "expected_1_sqrt_K": 0.31622776601683794,
+          "mean_signed_over_rms": 0.0025262465695998536,
+          "frac_cs_bound_positive": 0.00586,
+          "frac_actual_signed_positive": 0.9317
+        },
+        {
+          "K": 20,
+          "rms_c": 1.998699604821816,
+          "rms_proj_u": 0.44697092886514356,
+          "ratio": 0.22363086868423682,
+          "expected_1_sqrt_K": 0.22360679774997896,
+          "mean_signed_over_rms": 0.002057684842456374,
+          "frac_cs_bound_positive": 0.00012,
+          "frac_actual_signed_positive": 0.9821
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "section": "Sec3_Mechanics",
+      "name": "ema_hb_equivalence_step_0",
+      "status": "PASS",
+      "detail": "v_EMA == (1-beta) v_HB (residual=0)"
+    },
+    {
+      "section": "Sec3_Mechanics",
+      "name": "ema_hb_equivalence_step_1",
+      "status": "PASS",
+      "detail": "v_EMA == (1-beta) v_HB (residual=0)"
+    },
+    {
+      "section": "Sec3_Mechanics",
+      "name": "ema_hb_equivalence_step_2",
+      "status": "PASS",
+      "detail": "v_EMA == (1-beta) v_HB (residual=0)"
+    },
+    {
+      "section": "Sec3_Mechanics",
+      "name": "ema_hb_equivalence_step_3",
+      "status": "PASS",
+      "detail": "v_EMA == (1-beta) v_HB (residual=0)"
+    },
+    {
+      "section": "Sec3_Mechanics",
+      "name": "ema_hb_equivalence_step_4",
+      "status": "PASS",
+      "detail": "v_EMA == (1-beta) v_HB (residual=0)"
+    },
+    {
+      "section": "Sec3_Mechanics",
+      "name": "ema_hb_equivalence_step_5",
+      "status": "PASS",
+      "detail": "v_EMA == (1-beta) v_HB (residual=0)"
+    },
+    {
+      "section": "Sec3_Mechanics",
+      "name": "ema_threshold_cancellation",
+      "status": "PASS",
+      "detail": "eta_max^EMA == c / e_max (residual=0)"
+    },
+    {
+      "section": "Sec3_Mechanics",
+      "name": "rownorm_first_order_tangent",
+      "status": "PASS",
+      "detail": "d/deps RowNorm_c(B + eps*d)|_0 == Pi_B d (residual=0_matrix)"
+    },
+    {
+      "section": "Sec3_Mechanics",
+      "name": "nmda_gate_derivative",
+      "status": "PASS",
+      "detail": "d(psi_v4)/d(dist) < 0 strictly (residual=0)"
+    },
+    {
+      "section": "Sec3_Mechanics",
+      "name": "nmda_vs_prox_positivity",
+      "status": "PASS",
+      "detail": "psi_v4(d=10)=0.002071 > 0 vs prox(d>=1)=[0.0, 0.0, 0.0]",
+      "metrics": {
+        "psi_v4_vals": [
+          0.3499999940395355,
+          0.1367187350988388,
+          0.07231404632329941,
+          0.030276816338300705,
+          0.002071005990728736
+        ],
+        "prox_vals": [
+          0.30000001192092896,
+          0.15000000596046448,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "section": "Sec3_Mechanics",
+      "name": "rec_norm_below_threshold",
+      "status": "PASS",
+      "detail": "No shrink when ||W||_F <= rho_max (actual=0, expected=0, err=0.000e+00 <= 1.0e-06)",
+      "metrics": {
+        "actual": 0.0,
+        "expected": 0.0,
+        "abs_err": 0.0,
+        "tol": 1e-06
+      }
+    },
+    {
+      "section": "Sec3_Mechanics",
+      "name": "rec_norm_above_threshold",
+      "status": "PASS",
+      "detail": "Clamped exactly to rho_max when ||W||_F > rho_max (actual=2.5, expected=2.5, err=2.384e-07 <= 1.0e-06)",
+      "metrics": {
+        "actual": 2.500000238418579,
+        "expected": 2.5,
+        "abs_err": 2.384185791015625e-07,
+        "tol": 1e-06
+      }
+    },
+    {
+      "section": "Prop1_B1",
+      "name": "circular_proxy_drift",
+      "status": "PASS",
+      "detail": "Delta p^circ = eta_B (e^out)^2 p (residual=0)"
+    },
+    {
+      "section": "Prop1_B1",
+      "name": "circular_anti_aligned_sign",
+      "status": "PASS",
+      "detail": "At w=+1, b=-1, e^out=+1: Delta p^circ = -eta_B < 0 (residual=0)"
+    },
+    {
+      "section": "Prop1_B1",
+      "name": "ddr_anti_aligned_sign",
+      "status": "PASS",
+      "detail": "w_hat * Delta b^DDR(b=-1) = -eta_B psi tanh(1) (residual=0)"
+    },
+    {
+      "section": "Prop1_B1",
+      "name": "tanh_1_numeric",
+      "status": "PASS",
+      "detail": "tanh(1) approx 0.762 (actual=0.761594, expected=0.761594, err=4.424e-11 <= 1.0e-08)",
+      "metrics": {
+        "actual": 0.7615941559557649,
+        "expected": 0.761594156,
+        "abs_err": 4.4235171081652425e-11,
+        "tol": 1e-08
+      }
+    },
+    {
+      "section": "Prop1_B1",
+      "name": "forward_crossing_time",
+      "status": "PASS",
+      "detail": "t_c = 1 / (eta_W alpha_eff psi) (residual=0)"
+    },
+    {
+      "section": "Thm1_B2",
+      "name": "quotient_rule_What",
+      "status": "PASS",
+      "detail": "d(W_hat)/dt == (I - W_hat W_hat^T) W_dot / r (residual=0_matrix)"
+    },
+    {
+      "section": "Thm1_B2",
+      "name": "leibniz_product_rule",
+      "status": "PASS",
+      "detail": "dP/dt == <B_dot, W_hat> + <B, W_hat_dot> (residual=0)"
+    },
+    {
+      "section": "Thm1_B2",
+      "name": "B_perp_norm_sq",
+      "status": "PASS",
+      "detail": "||B_perp||^2 == c^2 sin^2(theta) (residual=0)"
+    },
+    {
+      "section": "Thm1_B2",
+      "name": "Sigma_e_B_decomposition",
+      "status": "PASS",
+      "detail": "Sigma_e B == (sigma_0^2 + sigma_s^2) P W_hat + sigma_0^2 B_perp (residual=0_matrix)"
+    },
+    {
+      "section": "Thm1_B2",
+      "name": "proj_W_Sigma_e_B",
+      "status": "PASS",
+      "detail": "(I - W_hat W_hat^T) Sigma_e B == sigma_0^2 B_perp (residual=0_matrix)"
+    },
+    {
+      "section": "Thm1_B2",
+      "name": "forward_drift_term",
+      "status": "PASS",
+      "detail": "E<B, dW_hat/dt> == psi A sin^2(theta) (residual=0)"
+    },
+    {
+      "section": "Thm1_B2",
+      "name": "feedback_sigma0_cancellation",
+      "status": "PASS",
+      "detail": "Pi_B (sigma_0^2 B) == 0 (residual=0_matrix)"
+    },
+    {
+      "section": "Thm1_B2",
+      "name": "feedback_drift_term",
+      "status": "PASS",
+      "detail": "E<dB/dt, W_hat> == eta_B psi kappa_bar sigma_s^2 sin^2(theta) P (residual=0)"
+    },
+    {
+      "section": "Thm1_B2",
+      "name": "total_drift_eq15",
+      "status": "PASS",
+      "detail": "Eq. (15) exact match (residual=0)"
+    },
+    {
+      "section": "Thm1_B2",
+      "name": "global_basin_threshold",
+      "status": "PASS",
+      "detail": "P^* <= -c iff eta_W alpha_eff sigma_0^2 c >= r eta_B kappa_bar sigma_s^2 (residual=0)"
+    },
+    {
+      "section": "Thm1_B2",
+      "name": "stein_ibp_polynomial",
+      "status": "PASS",
+      "detail": "E[u f(u)] == v_u E[f'(u)] (residual=0)"
+    },
+    {
+      "section": "Thm1_B2",
+      "name": "stein_ibp_tanh_quadrature",
+      "status": "PASS",
+      "detail": "Adaptive Gaussian Stein identity for tanh(u) (actual=4.44089e-16, expected=0, err=4.441e-16 <= 1.0e-11)",
+      "metrics": {
+        "actual": 4.440892098500626e-16,
+        "expected": 0.0,
+        "abs_err": 4.440892098500626e-16,
+        "tol": 1e-11
+      }
+    },
+    {
+      "section": "Thm1_B2",
+      "name": "softmax_subspace_projector_idempotent",
+      "status": "PASS",
+      "detail": "Pi_{1^perp}^2 == Pi_{1^perp} (residual=0_matrix)"
+    },
+    {
+      "section": "Thm1_B2",
+      "name": "softmax_zero_sum_B_perp",
+      "status": "PASS",
+      "detail": "Pi_{1^perp} B_perp == B_perp (residual=0_matrix)"
+    },
+    {
+      "section": "Thm1_B2",
+      "name": "softmax_zero_sum_Sigma_B",
+      "status": "PASS",
+      "detail": "Pi_{1^perp} Sigma_e B == Sigma_e B (residual=0_matrix)"
+    },
+    {
+      "section": "Thm1_B2",
+      "name": "monte_carlo_4M_max_error",
+      "status": "PASS",
+      "detail": "4x10^6 MC across 5 angles (20 deg: 0.03781 vs 0.03780; 120 deg: -0.10104 vs -0.10109) (actual=0.000127687, expected=0, err=1.277e-04 <= 5.0e-04)",
+      "metrics": {
+        "actual": 0.00012768686681926406,
+        "expected": 0.0,
+        "abs_err": 0.00012768686681926406,
+        "tol": 0.0005,
+        "rows": [
+          {
+            "theta_deg": 20,
+            "mc_total": 0.03781164631873115,
+            "closed_total": 0.03780189833354623,
+            "mc_feedback": 0.03422737825001946,
+            "closed_feedback": 0.03421945386880559,
+            "mc_forward": 0.003584268068711688,
+            "kappa_bar": 0.8894383355520785,
+            "abs_err": 9.747985184917207e-06
+          },
+          {
+            "theta_deg": 60,
+            "mc_total": 0.1469813811325214,
+            "closed_total": 0.1470237977686526,
+            "mc_feedback": 0.12403100065373616,
+            "closed_feedback": 0.1240550477686526,
+            "mc_forward": 0.022950380478785233,
+            "kappa_bar": 0.9451813163325913,
+            "abs_err": 4.241663613119284e-05
+          },
+          {
+            "theta_deg": 90,
+            "mc_total": 0.030497313133180753,
+            "closed_total": 0.030625000000000017,
+            "mc_feedback": -0.0001243700541567906,
+            "closed_feedback": 2.0812040750468618e-17,
+            "mc_forward": 0.030621683187337545,
+            "kappa_bar": 0.9711040540695967,
+            "abs_err": 0.00012768686681926406
+          },
+          {
+            "theta_deg": 120,
+            "mc_total": -0.10103915709447589,
+            "closed_total": -0.10108629776865256,
+            "mc_feedback": -0.12399021689210649,
+            "closed_feedback": -0.12405504776865255,
+            "mc_forward": 0.022951059797630603,
+            "kappa_bar": 0.9451813163325913,
+            "abs_err": 4.714067417667389e-05
+          },
+          {
+            "theta_deg": 160,
+            "mc_total": -0.030657970599634113,
+            "closed_total": -0.030637009404064962,
+            "mc_feedback": -0.03422993734240724,
+            "closed_feedback": -0.034219453868805615,
+            "mc_forward": 0.003571966742773131,
+            "kappa_bar": 0.8894383355520785,
+            "abs_err": 2.0961195569151048e-05
+          }
+        ]
+      }
+    },
+    {
+      "section": "Thm2_B3",
+      "name": "pi_b_symmetry",
+      "status": "PASS",
+      "detail": "Pi_B^T == Pi_B (residual=0_matrix)"
+    },
+    {
+      "section": "Thm2_B3",
+      "name": "pi_b_idempotency",
+      "status": "PASS",
+      "detail": "Pi_B^2 == Pi_B (residual=0_matrix)"
+    },
+    {
+      "section": "Thm2_B3",
+      "name": "pi_b_kernel",
+      "status": "PASS",
+      "detail": "B_hat^T Pi_B == 0 (residual=0_matrix)"
+    },
+    {
+      "section": "Thm2_B3",
+      "name": "dV_dtheta",
+      "status": "PASS",
+      "detail": "dV/dtheta == sin(theta) (residual=0)"
+    },
+    {
+      "section": "Thm2_B3",
+      "name": "equilibrium_deriv_zero",
+      "status": "PASS",
+      "detail": "f'(0) == -(psi/c)(A + eta_B kappa_bar sigma_s^2 c) < 0 (residual=0)"
+    },
+    {
+      "section": "Thm2_B3",
+      "name": "equilibrium_deriv_pi",
+      "status": "PASS",
+      "detail": "f'(pi) == +(psi/c)(A - eta_B kappa_bar sigma_s^2 c) (residual=0)"
+    },
+    {
+      "section": "Thm2_B3",
+      "name": "ln_tan_half_deriv",
+      "status": "PASS",
+      "detail": "d/dtheta ln(tan(theta/2)) == 1/sin(theta) (residual=0)"
+    },
+    {
+      "section": "Thm2_B3",
+      "name": "rk4_comparison_envelope",
+      "status": "PASS",
+      "detail": "P0=-0.2581 > P*=-0.6275, final theta=3.349e-06 rad, max bound excess=-1.000e-12",
+      "metrics": {
+        "P0": -0.2580878004394359,
+        "P_star": -0.6274509803921569,
+        "g_min": 0.047093805443971924,
+        "final_theta": 3.3493409862145734e-06
+      }
+    },
+    {
+      "section": "Thm3_B4",
+      "name": "finite_geometric_sum",
+      "status": "PASS",
+      "detail": "sum beta^k == (1-beta^n)/(1-beta) for beta < 1 (residual=0)"
+    },
+    {
+      "section": "Thm3_B4",
+      "name": "softmax_gradient_l2_bound_algebra",
+      "status": "PASS",
+      "detail": "2(1-p1)^2 - ||p - e1||^2 == 2*p2*p3 >= 0 (residual=0)"
+    },
+    {
+      "section": "Thm3_B4",
+      "name": "v3_eta_max",
+      "status": "PASS",
+      "detail": "Canonical v3 eta_max = 0.15 (30x above 0.005) (actual=0.15, expected=0.15, err=2.776e-17 <= 1.0e-12)",
+      "metrics": {
+        "actual": 0.15000000000000002,
+        "expected": 0.15,
+        "abs_err": 2.7755575615628914e-17,
+        "tol": 1e-12
+      }
+    },
+    {
+      "section": "Thm3_B4",
+      "name": "v3_margin_30x",
+      "status": "PASS",
+      "detail": "Canonical v3 margin = 30.0x (actual=30, expected=30, err=3.553e-15 <= 1.0e-12)",
+      "metrics": {
+        "actual": 30.000000000000004,
+        "expected": 30.0,
+        "abs_err": 3.552713678800501e-15,
+        "tol": 1e-12
+      }
+    },
+    {
+      "section": "Thm3_B4",
+      "name": "ema_c01_c04",
+      "status": "PASS",
+      "detail": "EMA c=0.10 threshold = 1.0 (actual=1, expected=1, err=0.000e+00 <= 1.0e-12)",
+      "metrics": {
+        "actual": 1.0,
+        "expected": 1.0,
+        "abs_err": 0.0,
+        "tol": 1e-12
+      }
+    },
+    {
+      "section": "Thm3_B4",
+      "name": "ema_c04",
+      "status": "PASS",
+      "detail": "EMA c=0.40 threshold = 4.0 (actual=4, expected=4, err=0.000e+00 <= 1.0e-12)",
+      "metrics": {
+        "actual": 4.0,
+        "expected": 4.0,
+        "abs_err": 0.0,
+        "tol": 1e-12
+      }
+    },
+    {
+      "section": "Thm3_B4",
+      "name": "worst_case_ce_emax",
+      "status": "PASS",
+      "detail": "gamma_0 * sqrt(2) approx 0.495 (actual=0.494975, expected=0.494975, err=3.058e-11 <= 1.0e-09)",
+      "metrics": {
+        "actual": 0.4949747468305833,
+        "expected": 0.4949747468,
+        "abs_err": 3.058331365934919e-11,
+        "tol": 1e-09
+      }
+    },
+    {
+      "section": "Thm3_B4",
+      "name": "worst_case_ema_threshold",
+      "status": "PASS",
+      "detail": "c / (gamma_0 * sqrt(2)) approx 0.808 (actual=0.808122, expected=0.808122, err=4.177e-11 <= 1.0e-09)",
+      "metrics": {
+        "actual": 0.8081220356417687,
+        "expected": 0.8081220356,
+        "abs_err": 4.176869961014518e-11,
+        "tol": 1e-09
+      }
+    },
+    {
+      "section": "Thm3_B4",
+      "name": "safety_margin_91_gt_5_3x",
+      "status": "PASS",
+      "detail": "project_9_1 safety margin = 5.3875x > 5.3x",
+      "metrics": {
+        "safety_margin_91": 5.387480237611792,
+        "e_max_ce": 0.4949747468305833,
+        "eta_max_ema_ce": 0.8081220356417687
+      }
+    },
+    {
+      "section": "Thm4_B5",
+      "name": "subtractive_lif_excursion_bound",
+      "status": "PASS",
+      "detail": "I_max + ((2-alpha_m)/(1-alpha_m))*thr (residual=0)"
+    },
+    {
+      "section": "Thm4_B5",
+      "name": "adversarial_mult_lif_bound",
+      "status": "PASS",
+      "detail": "max(|v-thr|/V_max)=0.1205 <= 1, min(psi_v4/psi_min)=66.1525 >= 1",
+      "metrics": {
+        "max_mult_ratio": 0.12049908466391455,
+        "min_psi_ratio": 66.15250263830586
+      }
+    },
+    {
+      "section": "Thm4_B5",
+      "name": "adversarial_subtractive_lif_bound",
+      "status": "PASS",
+      "detail": "max(|v_sub-thr|/V_max_sub)=0.0906 <= 1",
+      "metrics": {
+        "max_sub_ratio": 0.09063628262672918
+      }
+    },
+    {
+      "section": "Prop2_B6",
+      "name": "oja_riccati_ode_4x3",
+      "status": "PASS",
+      "detail": "dG/dt == S(I_K - G) + (I_K - G) S^T (exact 4x3) (residual=0_matrix)"
+    },
+    {
+      "section": "Prop2_B6",
+      "name": "oja_frobenius_lyapunov_4x3",
+      "status": "PASS",
+      "detail": "dL_Oja/dt == -Tr(E (S + S^T) E) (exact 4x3) (residual=0)"
+    },
+    {
+      "section": "Prop2_B6",
+      "name": "unconstrained_oja_local_attraction",
+      "status": "PASS",
+      "detail": "Unconstrained Oja L_Oja drops from 0.1700 to 1.01e-08",
+      "metrics": {
+        "L_init": 0.17003604332954944,
+        "L_final": 1.0145412473578379e-08
+      }
+    },
+    {
+      "section": "Prop2_B6",
+      "name": "trace_9_2_max",
+      "status": "PASS",
+      "detail": "9.2 L=3 traces [1.8432, 1.3824, 0.9216] << K=10 (actual=1.8432, expected=1.8432, err=0.000e+00 <= 1.0e-12)",
+      "metrics": {
+        "actual": 1.8432,
+        "expected": 1.8432,
+        "abs_err": 0.0,
+        "tol": 1e-12
+      }
+    },
+    {
+      "section": "Prop2_B6",
+      "name": "trace_9_2_min",
+      "status": "PASS",
+      "detail": "9.2 final trace 0.9216 (actual=0.9216, expected=0.9216, err=0.000e+00 <= 1.0e-12)",
+      "metrics": {
+        "actual": 0.9216,
+        "expected": 0.9216,
+        "abs_err": 0.0,
+        "tol": 1e-12
+      }
+    },
+    {
+      "section": "Prop2_B6",
+      "name": "trace_9_3_0",
+      "status": "PASS",
+      "detail": "9.3 L=2 trace[0] = 1.8432 << K=20 (actual=1.8432, expected=1.8432, err=0.000e+00 <= 1.0e-12)",
+      "metrics": {
+        "actual": 1.8432,
+        "expected": 1.8432,
+        "abs_err": 0.0,
+        "tol": 1e-12
+      }
+    },
+    {
+      "section": "Prop2_B6",
+      "name": "anchor_unroll_T_1",
+      "status": "PASS",
+      "detail": "Exact linear impulse-response unrolling (residual=0)"
+    },
+    {
+      "section": "Prop2_B6",
+      "name": "anchor_unroll_T_2",
+      "status": "PASS",
+      "detail": "Exact linear impulse-response unrolling (residual=0)"
+    },
+    {
+      "section": "Prop2_B6",
+      "name": "anchor_unroll_T_3",
+      "status": "PASS",
+      "detail": "Exact linear impulse-response unrolling (residual=0)"
+    },
+    {
+      "section": "Prop2_B6",
+      "name": "anchor_unroll_T_4",
+      "status": "PASS",
+      "detail": "Exact linear impulse-response unrolling (residual=0)"
+    },
+    {
+      "section": "Prop2_B6",
+      "name": "anchor_unroll_T_5",
+      "status": "PASS",
+      "detail": "Exact linear impulse-response unrolling (residual=0)"
+    },
+    {
+      "section": "Prop2_B6",
+      "name": "anchor_fixed_point",
+      "status": "PASS",
+      "detail": "Fixed point B_* satisfies anchor update (residual=0)"
+    },
+    {
+      "section": "Prop2_B6",
+      "name": "oja_tr_norm_psd_guarantee",
+      "status": "PASS",
+      "detail": "tr_norm guarantees min(1 - lam/Tr(G)) = 0.4338 >= 0 across wide/binary regimes (legacy hits -1.415 on wide K2)",
+      "metrics": {
+        "SCFD_128x20": {
+          "tr_G": 1.8432,
+          "legacy_min_mult": 0.8382359743118286,
+          "tr_norm_min_mult": 0.9122374057769775
+        },
+        "K2_SHD_256x20": {
+          "tr_G": 31.359999999999996,
+          "legacy_min_mult": -1.4147593975067139,
+          "tr_norm_min_mult": 0.9229987263679504
+        },
+        "XOR_20x2": {
+          "tr_G": 3.2000000000000006,
+          "legacy_min_mult": -0.8119430541992188,
+          "tr_norm_min_mult": 0.43376779556274414
+        }
+      }
+    },
+    {
+      "section": "Thm5_B7",
+      "name": "cov_tangent_norm_sq",
+      "status": "PASS",
+      "detail": "||Pi_B W_hat||^2 == sin^2(theta) (residual=0)"
+    },
+    {
+      "section": "Thm5_B7",
+      "name": "cov_tangent_dot_What",
+      "status": "PASS",
+      "detail": "<Pi_B W_hat, W_hat> == sin^2(theta) (residual=0)"
+    },
+    {
+      "section": "Thm5_B7",
+      "name": "p_cov_star_eta_independent_shift",
+      "status": "PASS",
+      "detail": "P_cov^* - P^* independent of eta_B (residual=0)"
+    },
+    {
+      "section": "Thm5_B7",
+      "name": "bessel_uncentered_z_equivalence",
+      "status": "PASS",
+      "detail": "1/B sum z_b (y_b - y_bar) == sample Cov(z, y) identically (residual=0)"
+    },
+    {
+      "section": "Thm5_B7",
+      "name": "mc_covariant_decorrelated_b256",
+      "status": "PASS",
+      "detail": "Decorrelated MC covariant drift strictly >0 at theta=160 deg (0.00441 vs 0.00440) (actual=6.63531e-05, expected=0, err=6.635e-05 <= 2.0e-03)",
+      "metrics": {
+        "actual": 6.635308637556112e-05,
+        "expected": 0.0,
+        "abs_err": 6.635308637556112e-05,
+        "tol": 0.002,
+        "rows": [
+          {
+            "theta_deg": 20,
+            "actual_drift_B256": 0.004404605815071023,
+            "expected_drift_B256": 0.004404487524953459,
+            "actual_drift_B16": 0.004147738662960902,
+            "expected_drift_B16": 0.004145400023485608
+          },
+          {
+            "theta_deg": 60,
+            "actual_drift_B256": 0.028172904726124437,
+            "expected_drift_B256": 0.028239257812499998,
+            "actual_drift_B16": 0.026522608157472177,
+            "expected_drift_B16": 0.026578124999999998
+          },
+          {
+            "theta_deg": 90,
+            "actual_drift_B256": 0.037693843269270215,
+            "expected_drift_B256": 0.037652343750000004,
+            "actual_drift_B16": 0.035496143936224606,
+            "expected_drift_B16": 0.035437500000000004
+          },
+          {
+            "theta_deg": 120,
+            "actual_drift_B256": 0.028258582969196155,
+            "expected_drift_B256": 0.02823925781250001,
+            "actual_drift_B16": 0.026598154310351303,
+            "expected_drift_B16": 0.026578125000000008
+          },
+          {
+            "theta_deg": 140,
+            "actual_drift_B256": 0.015544353025254974,
+            "expected_drift_B256": 0.015557041436461841,
+            "actual_drift_B16": 0.01463553874020657,
+            "expected_drift_B16": 0.014641921351964087
+          },
+          {
+            "theta_deg": 160,
+            "actual_drift_B256": 0.004412666054221199,
+            "expected_drift_B256": 0.004404487524953462,
+            "actual_drift_B16": 0.004147428491088547,
+            "expected_drift_B16": 0.0041454000234856115
+          }
+        ]
+      }
+    },
+    {
+      "section": "Thm5_B7",
+      "name": "mc_covariant_bessel_b16",
+      "status": "PASS",
+      "detail": "Finite-batch B=16 Bessel (15/16) covariant scaling (max err=5.8644e-05) (actual=5.86439e-05, expected=0, err=5.864e-05 <= 2.0e-03)",
+      "metrics": {
+        "actual": 5.86439362246019e-05,
+        "expected": 0.0,
+        "abs_err": 5.86439362246019e-05,
+        "tol": 0.002
+      }
+    },
+    {
+      "section": "Thm5_B7",
+      "name": "polar_deadzone_20deg",
+      "status": "PASS",
+      "detail": "Inside polar dead-zone (sin=0.342 < 0.5), adversarial drift=-0.0605 < 0"
+    },
+    {
+      "section": "Thm5_B7",
+      "name": "outside_deadzone_120deg",
+      "status": "PASS",
+      "detail": "Outside polar dead-zone (sin=0.866 > 0.5), drift=0.3550 > 0"
+    },
+    {
+      "section": "Thm5_B7",
+      "name": "polar_deadzone_160deg",
+      "status": "PASS",
+      "detail": "Inside polar dead-zone (sin=0.342 < 0.5), adversarial drift=-0.0605 < 0"
+    },
+    {
+      "section": "Thm5_B7",
+      "name": "cs_lower_bound_exact_equality",
+      "status": "PASS",
+      "detail": "Adversarial tangent vector achieves exact Cauchy-Schwarz lower bound sin(theta)(sigma_z^2 r sin(theta) - ||c||_2)"
+    },
+    {
+      "section": "Thm5_B7",
+      "name": "live_pytorch_err_only_trapped_negative",
+      "status": "PASS",
+      "detail": "Frozen-W err-only DDR stays negative: cos -0.5460 -> -0.5049",
+      "metrics": {
+        "cos_init": -0.545958936214447,
+        "cos_final": -0.5048944354057312
+      }
+    },
+    {
+      "section": "Thm5_B7",
+      "name": "live_pytorch_cov_only_flips_positive",
+      "status": "PASS",
+      "detail": "Frozen-W cov-only flips negative cos to positive: -0.5460 -> +0.5206",
+      "metrics": {
+        "cos_init": -0.545958936214447,
+        "cos_final": 0.520569384098053
+      }
+    },
+    {
+      "section": "Thm5_B7",
+      "name": "live_pytorch_ddr_cov_flips_positive",
+      "status": "PASS",
+      "detail": "Frozen-W DDR v4-Cov flips negative cos to positive: -0.5460 -> +0.5131",
+      "metrics": {
+        "cos_init": -0.545958936214447,
+        "cos_final": 0.5130769610404968
+      }
+    },
+    {
+      "section": "Thm5_B7",
+      "name": "live_pytorch_l2_err_only_trapped_negative",
+      "status": "PASS",
+      "detail": "L=2 frozen-W (v_th=0.5) err-only stays negative: L1/L2 [-0.6951, -0.5607] -> [-0.4382, -0.3838]",
+      "metrics": {
+        "cos_init": [
+          -0.6950763463973999,
+          -0.5606685876846313
+        ],
+        "cos_final": [
+          -0.4382094144821167,
+          -0.3837719261646271
+        ]
+      }
+    },
+    {
+      "section": "Thm5_B7",
+      "name": "live_pytorch_l2_ddr_cov_flips_positive",
+      "status": "PASS",
+      "detail": "L=2 frozen-W (v_th=0.5) DDR v4-Cov flips L1 & L2 positive (with L1 < L2): [-0.6951, -0.5607] -> [0.3258, 0.6503]",
+      "metrics": {
+        "cos_init": [
+          -0.6950763463973999,
+          -0.5606685876846313
+        ],
+        "cos_final": [
+          0.32579681277275085,
+          0.6502760648727417
+        ]
+      }
+    },
+    {
+      "section": "Thm5_B7",
+      "name": "live_pytorch_l2_sparse_recurrent_attenuation",
+      "status": "PASS",
+      "detail": "L=2 sparse frozen-W (v_th=1.0) Thm 5 scope boundary (L1 attenuated near 0 while L2 flips >0.20): err=[-0.4682, -0.4847], cov=[-0.0261, 0.2724]",
+      "metrics": {
+        "err_final": [
+          -0.4681732654571533,
+          -0.48472529649734497
+        ],
+        "cov_final": [
+          -0.026141472160816193,
+          0.27241837978363037
+        ]
+      }
+    },
+    {
+      "section": "Cor1_B7",
+      "name": "isotropic_proj_var_ratio",
+      "status": "PASS",
+      "detail": "Var(<c_j, u_j>) == (s_off^2 * sigma_W^2 / K) * ||u_j||^2 identically (residual=0)"
+    },
+    {
+      "section": "Cor1_B7",
+      "name": "trace_norm_identity",
+      "status": "PASS",
+      "detail": "E[||c_j||_2^2] == trace(Cov(c_j)) == s_off^2 * sigma_W^2 (residual=0)"
+    },
+    {
+      "section": "Cor1_B7",
+      "name": "mean_cancellation_K2",
+      "status": "PASS",
+      "detail": "K=2: normalized |E[<c,PiW>]| / (sin*RMS||c||) = 0.0000 < 0.015"
+    },
+    {
+      "section": "Cor1_B7",
+      "name": "rms_inv_sqrtK_2",
+      "status": "PASS",
+      "detail": "K=2: RMS(<c,u>)/RMS||c|| = 0.7052 vs 1/sqrt(K)=0.7071 (actual=0.705234, expected=0.707107, err=1.873e-03 <= 1.2e-02)",
+      "metrics": {
+        "actual": 0.7052339005173538,
+        "expected": 0.7071067811865475,
+        "abs_err": 0.0018728806691936661,
+        "tol": 0.012
+      }
+    },
+    {
+      "section": "Cor1_B7",
+      "name": "mean_cancellation_K10",
+      "status": "PASS",
+      "detail": "K=10: normalized |E[<c,PiW>]| / (sin*RMS||c||) = 0.0025 < 0.015"
+    },
+    {
+      "section": "Cor1_B7",
+      "name": "rms_inv_sqrtK_10",
+      "status": "PASS",
+      "detail": "K=10: RMS(<c,u>)/RMS||c|| = 0.3157 vs 1/sqrt(K)=0.3162 (actual=0.315725, expected=0.316228, err=5.030e-04 <= 1.2e-02)",
+      "metrics": {
+        "actual": 0.31572476197918103,
+        "expected": 0.31622776601683794,
+        "abs_err": 0.0005030040376569067,
+        "tol": 0.012
+      }
+    },
+    {
+      "section": "Cor1_B7",
+      "name": "mean_cancellation_K20",
+      "status": "PASS",
+      "detail": "K=20: normalized |E[<c,PiW>]| / (sin*RMS||c||) = 0.0021 < 0.015"
+    },
+    {
+      "section": "Cor1_B7",
+      "name": "rms_inv_sqrtK_20",
+      "status": "PASS",
+      "detail": "K=20: RMS(<c,u>)/RMS||c|| = 0.2236 vs 1/sqrt(K)=0.2236 (actual=0.223631, expected=0.223607, err=2.407e-05 <= 1.2e-02)",
+      "metrics": {
+        "actual": 0.22363086868423682,
+        "expected": 0.22360679774997896,
+        "abs_err": 2.4070934257852672e-05,
+        "tol": 0.012
+      }
+    },
+    {
+      "section": "Cor1_B7",
+      "name": "signed_drift_overcomes_cs_bound_K20",
+      "status": "PASS",
+      "detail": "K=20, gamma~2.0: CS bound >0 only 0.0%, actual signed drift >0 in 98.2%",
+      "metrics": {
+        "rows": [
+          {
+            "K": 2,
+            "rms_c": 1.996245250986018,
+            "rms_proj_u": 1.4078198247421134,
+            "ratio": 0.7052339005173538,
+            "expected_1_sqrt_K": 0.7071067811865475,
+            "mean_signed_over_rms": 2.2451633741200386e-05,
+            "frac_cs_bound_positive": 0.19934,
+            "frac_actual_signed_positive": 0.7483
+          },
+          {
+            "K": 10,
+            "rms_c": 1.9991022218535743,
+            "rms_proj_u": 0.6311660731667718,
+            "ratio": 0.31572476197918103,
+            "expected_1_sqrt_K": 0.31622776601683794,
+            "mean_signed_over_rms": 0.0025262465695998536,
+            "frac_cs_bound_positive": 0.00586,
+            "frac_actual_signed_positive": 0.9317
+          },
+          {
+            "K": 20,
+            "rms_c": 1.998699604821816,
+            "rms_proj_u": 0.44697092886514356,
+            "ratio": 0.22363086868423682,
+            "expected_1_sqrt_K": 0.22360679774997896,
+            "mean_signed_over_rms": 0.002057684842456374,
+            "frac_cs_bound_positive": 0.00012,
+            "frac_actual_signed_positive": 0.9821
+          }
+        ]
+      }
+    }
+  ]
+}
